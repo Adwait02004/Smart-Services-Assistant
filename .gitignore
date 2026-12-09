@@ -1,0 +1,23 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated datasets & serialized model binaries (reproducible via `python -m src.pipeline train`)
+data/*.csv
+data/*.parquet
+artifacts/*.pkl
+artifacts/*.joblib
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

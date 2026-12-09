@@ -1,0 +1,12 @@
+{
+  "best_model": "HistGradientBoostingLTR",
+  "sentiment_benchmark": {
+    "vader_accuracy": 0.6351,
+    "vader_macro_f1": 0.5363,
+    "supervised_accuracy": 0.8539,
+    "supervised_macro_f1": 0.8494
+  },
+  "n_train_rows": 15750,
+  "n_val_rows": 3375,
+  "n_test_rows": 3375
+}

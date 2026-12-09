@@ -1,0 +1,9 @@
+[project]
+name = "smart-services-assistant"
+version = "0.1.0"
+description = "Two-Stage AI/ML Local Services Recommendation & Learning-to-Rank Engine"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
