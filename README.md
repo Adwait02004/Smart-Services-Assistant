@@ -62,6 +62,7 @@ User Query + Geo + Budget + Urgency
 │   └── evaluation/metrics.py         # NDCG@K, MRR, MAP@K, P@K, 95% Bootstrap CIs, slice analysis
 ├── notebooks/
 │   └── 01_eda_nlp_and_ranking_experiments.ipynb
+├── streamlit_app.py                  # Python-only ML evaluation & recommendation workbench
 └── tests/
     ├── test_features_and_leakage.py
     ├── test_nlp_sentiment.py
@@ -90,7 +91,12 @@ python -m venv .venv
   --lat 37.7749 --lon -122.4194 --urgent --budget 130 --top-k 5
 ```
 
-### 4. Run Automated Tests
+### 4. Launch the Python-Only Streamlit ML Workbench
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```
+
+### 5. Run Automated Tests
 ```powershell
 .\.venv\Scripts\pytest.exe -v
 ```

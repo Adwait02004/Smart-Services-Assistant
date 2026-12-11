@@ -10,3 +10,5 @@ nbformat>=5.10.0
 nbconvert>=7.16.0
 ipykernel>=6.29.0
 vaderSentiment>=3.3.2
+streamlit>=1.55.0
+altair>=5.0.0
