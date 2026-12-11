@@ -207,8 +207,8 @@ with st.container(gap="small"):
         "HistGradientBoosting Learning-to-Rank, and UCB/MMR post-processing."
     )
     with st.container(horizontal=True, gap="small"):
-        st.badge("Python ML & NLP", icon=":material/memory:", color="green")
-        st.badge("GroupShuffleSplit Zero-Leakage", icon=":material/verified:", color="blue")
+        st.badge("Python ML & NLP", icon=":material/memory:", color="blue")
+        st.badge("GroupShuffleSplit Zero-Leakage", icon=":material/verified:", color="violet")
         st.badge("3-Stage Retrieval + LTR + MMR", icon=":material/layers:", color="orange")
 
 # KPI summary cards with uniform 4-column box sizing & progression sparklines
@@ -378,7 +378,7 @@ if tab_infer.open:
                     with st.container(border=True, gap="small", height="stretch"):
                         with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
                             st.markdown(f"**#{int(srow['rank'])} {srow['business_name']}**")
-                            st.badge(str(srow["category"]).replace("_", " "), color="green")
+                            st.badge(str(srow["category"]).replace("_", " "), color="blue")
                         st.caption(
                             f"Score **{srow['final_score']:.3f}** | Stage 1 rank **#{int(srow['stage1_rank'])}** | "
                             f"Semantic **{srow['semantic_match']:.2f}**"
@@ -443,7 +443,7 @@ if tab_infer.open:
                         y=alt.Y("feature:N", sort="-x", title=None),
                         color=alt.Color(
                             "direction:N",
-                            scale=alt.Scale(domain=["Positive", "Negative"], range=["#0F766E", "#DC2626"]),
+                            scale=alt.Scale(domain=["Positive", "Negative"], range=["#2563EB", "#D97706"]),
                             title=None,
                         ),
                         tooltip=["feature:N", alt.Tooltip("contribution:Q", format="+.4f")],
@@ -479,7 +479,7 @@ if tab_eval.open:
                         color=alt.Color(
                             "model:N",
                             title="Model",
-                            scale=alt.Scale(range=["#0F766E", "#2563EB", "#D97706", "#94A3B8"]),
+                            scale=alt.Scale(range=["#2563EB", "#7C3AED", "#D97706", "#94A3B8"]),
                         ),
                         tooltip=["model:N", "metric:N", alt.Tooltip("score:Q", format=".4f")],
                     )
@@ -493,7 +493,7 @@ if tab_eval.open:
                 st.dataframe(slices_df, height=180, hide_index=True)
                 slice_chart = style_light_chart(
                     alt.Chart(slices_df)
-                    .mark_bar(cornerRadiusEnd=5, color="#0F766E", height=20)
+                    .mark_bar(cornerRadiusEnd=5, color="#2563EB", height=20)
                     .encode(
                         x=alt.X("ndcg@5:Q", title="Test NDCG@5", scale=alt.Scale(domain=[0.5, 1.0])),
                         y=alt.Y("slice:N", sort="-x", title=None),
@@ -511,7 +511,7 @@ if tab_eval.open:
 
             bars = (
                 alt.Chart(top_imp)
-                .mark_bar(cornerRadiusEnd=5, color="#2563EB", height=18)
+                .mark_bar(cornerRadiusEnd=5, color="#4F46E5", height=18)
                 .encode(
                     x=alt.X("ndcg5_drop_mean:Q", title="Mean NDCG@5 drop when feature is permuted"),
                     y=alt.Y("feature:N", sort="-x", title=None),
@@ -567,7 +567,7 @@ if tab_nlp.open:
                         color=alt.Color(
                             "model:N",
                             title="Model",
-                            scale=alt.Scale(range=["#0F766E", "#94A3B8"]),
+                            scale=alt.Scale(range=["#2563EB", "#94A3B8"]),
                         ),
                         tooltip=["model:N", "metric:N", alt.Tooltip("score:Q", format=".4f")],
                     )
@@ -623,7 +623,7 @@ if tab_nlp.open:
                         color=alt.Color(
                             "geo_density:N",
                             title="Density",
-                            scale=alt.Scale(domain=["dense", "sparse"], range=["#0F766E", "#D97706"]),
+                            scale=alt.Scale(domain=["dense", "sparse"], range=["#2563EB", "#D97706"]),
                         ),
                         tooltip=["business_name:N", "category:N", "neighborhood:N", "review_count:Q"],
                     )
@@ -645,7 +645,7 @@ if tab_nlp.open:
                         color=alt.Color(
                             "segment:N",
                             title="Segment",
-                            scale=alt.Scale(domain=["Cold-start (<=3)", "Established"], range=["#DC2626", "#2563EB"]),
+                            scale=alt.Scale(domain=["Cold-start (<=3)", "Established"], range=["#D97706", "#4F46E5"]),
                         ),
                         tooltip=["business_name:N", "review_count:Q", "observed_avg_rating:Q"],
                     )

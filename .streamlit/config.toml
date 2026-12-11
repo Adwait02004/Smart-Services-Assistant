@@ -2,12 +2,12 @@
 
 [theme]
 base = "light"
-primaryColor = "#0F766E"
+primaryColor = "#2563EB"
 backgroundColor = "#FFFFFF"
 secondaryBackgroundColor = "#F1F5F9"
 codeBackgroundColor = "#F1F5F9"
 textColor = "#0F172A"
-linkColor = "#0F766E"
+linkColor = "#2563EB"
 codeTextColor = "#0F172A"
 borderColor = "#CBD5E1"
 showWidgetBorder = true
@@ -49,16 +49,16 @@ grayColor = "#64748B"
 dataframeBorderColor = "#E2E8F0"
 dataframeHeaderBackgroundColor = "#F8FAFC"
 
-# Chart palettes
-chartCategoricalColors = ["#0F766E", "#2563EB", "#D97706", "#7C3AED", "#DC2626", "#059669", "#475569"]
-chartSequentialColors = ["#F0FDFA", "#CCFBF1", "#99F6E4", "#5EEAD4", "#2DD4BF", "#14B8A6", "#0D9488", "#0F766E", "#115E59", "#134E4A"]
+# Chart palettes (colorblind-safe blue, indigo, amber, violet, slate — no red/green)
+chartCategoricalColors = ["#2563EB", "#4F46E5", "#D97706", "#0284C7", "#7C3AED", "#F59E0B", "#64748B"]
+chartSequentialColors = ["#EFF6FF", "#DBEAFE", "#BFDBFE", "#93C5FD", "#60A5FA", "#3B82F6", "#2563EB", "#1D4ED8", "#1E40AF", "#1E3A8A"]
 
 [theme.sidebar]
 backgroundColor = "#F8FAFC"
-secondaryBackgroundColor = "#EFF6F5"
+secondaryBackgroundColor = "#EFF6FF"
 codeBackgroundColor = "#E2E8F0"
 textColor = "#0F172A"
 borderColor = "#CBD5E1"
-primaryColor = "#0F766E"
+primaryColor = "#2563EB"
 dataframeHeaderBackgroundColor = "#F1F5F9"
 dataframeBorderColor = "#CBD5E1"
